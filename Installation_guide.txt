@@ -1,0 +1,7 @@
+To install
+Open http://localhost/queue-buddy/install.php and fill in:
+
+Section	What to enter
+Database	host localhost, port 3306, name queue_buddy, user root, password blank
+Administrator	your own username and password — not admin / Admin12345
+First queue	a name and prefix, e.g. Queue Buddy Central / CB

@@ -1,0 +1,80 @@
+[data-theme="light"] {
+  color-scheme: light;
+}
+
+[data-theme="light"] body {
+  background-color: #f4f7fb;
+  color: #1e293b;
+}
+
+[data-theme="light"] .grid-pattern,
+[data-theme="light"] .dot-grid {
+  background-image: radial-gradient(rgba(71, 85, 105, .12) 1px, transparent 1px);
+}
+
+[data-theme="light"] .bg-dark-bg,
+[data-theme="light"] [class~="bg-dark-bg/85"],
+[data-theme="light"] [class~="bg-dark-bg/60"] {
+  background-color: #f4f7fb;
+}
+
+[data-theme="light"] .bg-dark-card,
+[data-theme="light"] [class~="bg-dark-card/50"] {
+  background-color: #ffffff;
+}
+
+[data-theme="light"] .bg-dark-cardSub,
+[data-theme="light"] [class~="bg-dark-cardSub/40"],
+[data-theme="light"] [class~="bg-dark-cardSub/60"] {
+  background-color: #f1f5f9;
+}
+
+[data-theme="light"] .border-dark-border,
+[data-theme="light"] [class~="border-dark-border/80"],
+[data-theme="light"] [class~="border-dark-border/60"] {
+  border-color: #dbe3ee;
+}
+
+[data-theme="light"] .text-white {
+  color: #172033;
+}
+
+[data-theme="light"] .text-slate-100 {
+  color: #1e293b;
+}
+
+[data-theme="light"] .text-slate-200,
+[data-theme="light"] .text-slate-300 {
+  color: #334155;
+}
+
+[data-theme="light"] .text-slate-400,
+[data-theme="light"] .text-slate-500 {
+  color: #64748b;
+}
+
+[data-theme="light"] .text-slate-600,
+[data-theme="light"] .text-slate-700 {
+  color: #475569;
+}
+
+[data-theme="light"] .bg-slate-800 {
+  background-color: #e2e8f0;
+}
+
+[data-theme="light"] .border-slate-700 {
+  border-color: #cbd5e1;
+}
+
+[data-theme="light"] .placeholder-slate-600::placeholder {
+  color: #64748b;
+}
+
+[data-theme="light"] select option {
+  background: #ffffff;
+  color: #1e293b;
+}
+
+[data-theme="light"] .shadow-glow {
+  box-shadow: 0 12px 30px -18px rgba(15, 23, 42, .28);
+}

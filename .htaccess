@@ -1,0 +1,16 @@
+# BEGIN Queue Buddy protection
+# Deny the config file and any backup a person or editor might leave behind.
+<FilesMatch "^config\.php(\..*)?$">
+    Require all denied
+</FilesMatch>
+
+# Deny the above-web-root config name if it ever lands here.
+<FilesMatch "^queue-buddy-config\.php$">
+    Require all denied
+</FilesMatch>
+
+# Documentation and developer notes are not for the public.
+<FilesMatch "\.(md|sql|log|bak|old|orig|swp|dist)$">
+    Require all denied
+</FilesMatch>
+# END Queue Buddy protection

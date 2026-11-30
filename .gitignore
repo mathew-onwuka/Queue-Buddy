@@ -1,0 +1,10 @@
+/config.php
+/config.php.*
+/queue-buddy-config.php
+/.env
+/.env.*
+*.log
+*.bak
+*.old
+*.orig
+*.swp
